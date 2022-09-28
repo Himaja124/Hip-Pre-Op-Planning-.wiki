@@ -1,0 +1,3 @@
+python
+blender
+blender-addon
